@@ -1,0 +1,25 @@
+{
+  "name": "aegis-studio-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AEGIS Studio — defense-grade HMI / UI-UX design surface",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.408.0",
+    "nanoid": "^5.0.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.1.1",
+    "vite": "^5.3.4"
+  }
+}

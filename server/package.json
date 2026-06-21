@@ -1,0 +1,16 @@
+{
+  "name": "aegis-studio-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Optional pure-Node cloud sync backend for AEGIS Studio",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7"
+  }
+}

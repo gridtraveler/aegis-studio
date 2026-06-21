@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0a0e14" />
+    <meta name="description" content="AEGIS Studio — defense-grade HMI and UI/UX design surface. Build, animate, and export mission-critical interfaces." />
+    <title>AEGIS Studio · HMI Design Surface</title>
+    <style>
+      html, body, #root { height: 100%; margin: 0; background: #0a0e14; }
+      * { box-sizing: border-box; }
+      ::-webkit-scrollbar { width: 9px; height: 9px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #232d3f; border-radius: 5px; }
+      ::-webkit-scrollbar-thumb:hover { background: #2d3a52; }
+      input, button, textarea { font-family: inherit; }
+      input:focus, button:focus, textarea:focus { outline: 1px solid #1d8a82; outline-offset: 1px; }
+      @keyframes aegis-spin { to { transform: rotate(360deg); } }
+      .aegis-spin { animation: aegis-spin 0.8s linear infinite; }
+      @keyframes aegis-pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.55; } }
+      .aegis-pulse { animation: aegis-pulse 2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .aegis-spin, .aegis-pulse { animation: none; } * { transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
